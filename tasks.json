@@ -676,10 +676,10 @@
       "title": "期刊討論會候選文獻搜尋（內分泌綜論與指引，定期重跑）",
       "status": "in_progress",
       "machine": "Mac",
-      "category": "醫學",
+      "category": "排程",
       "created": "2026-11-05",
-      "updated": "2026-11-05",
-      "note": "每隔幾個月重跑；交班單在 ~/OneDrive/Medicine/期刊討論會文獻搜尋/HANDOFF.md；最新成品 2026-11 內分泌綜論與指引清單.html"
+      "updated": "2026-11-22",
+      "note": "每隔幾個月手動重跑，不是 launchd；交班單在 ~/OneDrive/Medicine/期刊討論會文獻搜尋/HANDOFF.md；最新成品 2026-11 內分泌綜論與指引清單.html"
     },
     {
       "id": "blog-glp1-eye-naion-fda-update",
