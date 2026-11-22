@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-22",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -664,12 +664,12 @@
     {
       "id": "lecture-empower-ckm-1111",
       "title": "EMPOWER CKM Forum 演講（11/11）",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Office",
       "category": "演講教學",
       "created": "2026-11-02",
-      "updated": "2026-11-11",
-      "note": "演講當天修改三輪完成，Codex 複核通過；使用者決定以 09:31 的合併版（31 張）上台，原廠頁的幾項建議維持不改。"
+      "updated": "2026-11-22",
+      "note": "演講當天修改三輪完成，Codex 複核通過；使用者決定以 09:31 的合併版（31 張）上台，原廠頁的幾項建議維持不改｜11/11 講畢"
     },
     {
       "id": "journal-club-lit-search",
