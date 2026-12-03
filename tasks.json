@@ -719,7 +719,7 @@
       "category": "生活",
       "created": "2026-12-03",
       "updated": "2026-12-03",
-      "note": "codex 生配圖中，完成後放 Cloudflare Pages"
+      "note": "網頁與 11 張配圖完成，待 wrangler 重新登入後部署到 Cloudflare Pages"
     }
   ]
 }
