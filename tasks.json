@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -720,6 +720,16 @@
       "created": "2026-12-03",
       "updated": "2026-12-03",
       "note": "https://spirited-away-guide.pages.dev/ ｜已上線並加進網頁入口；等使用者看過內容"
+    },
+    {
+      "id": "amoc-explainer",
+      "title": "AMOC（大西洋經向翻轉環流）科普網頁",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "生活",
+      "created": "2026-12-05",
+      "updated": "2026-12-05",
+      "note": "查資料→寫網頁→Codex 查核→部署 Cloudflare Pages"
     }
   ]
 }
