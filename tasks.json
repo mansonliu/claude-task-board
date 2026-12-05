@@ -714,12 +714,12 @@
     {
       "id": "spirited-away-guide",
       "title": "神隱少女劇情解析圖解網頁",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac",
       "category": "生活",
       "created": "2026-12-03",
-      "updated": "2026-12-03",
-      "note": "https://spirited-away-guide.pages.dev/ ｜已上線並加進網頁入口；等使用者看過內容"
+      "updated": "2026-12-05",
+      "note": "https://spirited-away-guide.pages.dev/ ｜已上線並加進網頁入口"
     },
     {
       "id": "amoc-explainer",
