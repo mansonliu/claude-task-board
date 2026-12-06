@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -698,8 +698,8 @@
       "machine": "Mac",
       "category": "生活",
       "created": "2026-11-15",
-      "updated": "2026-11-15",
-      "note": "https://claude.ai/artifact/8y16AXQvi84ZjGc8LBqWch｜本機版 ~/Downloads/哥吉拉-0.0圖解/；codex 生 10 張插圖"
+      "updated": "2026-12-06",
+      "note": "https://godzilla-minus-zero-guide.pages.dev/ ｜2026-12-06 從 Claude 成品搬到 Cloudflare Pages，並加進網頁入口；原始檔與交班單在 OneDrive 雜物/godzilla-minus-zero-guide；codex 生 10 張插圖；舊的成品連結還在 https://claude.ai/artifact/8y16AXQvi84ZjGc8LBqWch"
     },
     {
       "id": "blog-lipid-inclisiran",
