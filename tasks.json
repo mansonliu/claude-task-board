@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -488,8 +488,8 @@
       "machine": "Mac mini",
       "category": "生活",
       "created": "2026-08-20",
-      "updated": "2026-12-02",
-      "note": "12/2：兩頁首頁改「近期訓練建議」（依最新手錶資料寫 W7–W9 重點，每項有做法、目的、效果），各章精簡加重點框；補 12 月月檢。12/19 自測後重寫近期建議。網址 https://harco-hyrox-prep.pages.dev/ （跑步頁 /running/）"
+      "updated": "2026-12-08",
+      "note": "12/8：更新近期訓練建議（W7 實際、基礎期短間歇跑完、恢復指標回來長跑照排；Wall Ball 主課與扛肩弓箭步是這兩週重點）。12/19 自測後重寫近期建議。網址 https://harco-hyrox-prep.pages.dev/ （跑步頁 /running/）"
     },
     {
       "id": "obesity-guideline-proofread",
