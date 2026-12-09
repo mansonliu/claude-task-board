@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -730,6 +730,16 @@
       "created": "2026-12-05",
       "updated": "2026-12-05",
       "note": "https://amoc-explainer.pages.dev/ ｜已上線；縮短篇幅並加 3D 動畫後定案；交班單在 OneDrive 雜物/amoc-explainer"
+    },
+    {
+      "id": "blog-glp1ra-nhi-1160101",
+      "title": "GLP-1 RA／SGLT-2 抑制劑健保給付文依 116/1/1 新規更新",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "網誌",
+      "created": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": "https://hanwenliu.blogspot.com/2020/05/GLP-1RA-SGLT-2i-regulation.html ｜草稿完成、Codex 複審中；Blogger 授權過期，等重新授權後上線"
     }
   ]
 }
