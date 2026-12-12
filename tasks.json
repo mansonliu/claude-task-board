@@ -750,6 +750,16 @@
       "created": "2026-12-12",
       "updated": "2026-12-12",
       "note": "線上版 https://claude.ai/artifact/FvE9prKWfWN7HipDVqzZg9 ；本機已依原廠說明書、台灣版 Libre 2 手冊與 ADA 2026 修改 15 張，尚未發佈；Codex 第四輪複審中；使用者指示暫停"
+    },
+    {
+      "id": "recurring-harco-daily-update",
+      "title": "混合體能賽事備賽頁每日自動更新（Garmin）",
+      "status": "in_progress",
+      "machine": "Mac mini",
+      "category": "排程",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "note": "https://harco-hyrox-prep.pages.dev/ ｜每天 09:30 launchd（com.mansonliu.harco-daily-update）：git pull → 抓 Garmin 活動與 HRV／安靜心率／睡眠 → 有新資料才用 claude -p 判斷備賽頁、跑步頁要不要改 → 有改就 build、commit、push（會自動改網頁；配速處方與課表骨架不自動改）。失敗跳 macOS 通知並寄信。log 在 ~/Library/Logs/harco-daily-update/history.log，管理指令在 repo 的 HANDOFF.md。2027-03-13 賽後檢討要不要收掉"
     }
   ]
 }
