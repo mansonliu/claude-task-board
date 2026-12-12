@@ -454,11 +454,11 @@
     {
       "id": "cura-zhtw-i18n",
       "title": "Cura 繁中語系檔補完（816 條未翻譯）",
-      "status": "done",
+      "status": "in_progress",
       "machine": "Mac",
       "category": "環境工具",
       "created": "2026-08-01",
-      "updated": "2026-08-01",
+      "updated": "2026-12-12",
       "note": "翻譯已產出驗證完成，待 sudo 安裝進 app bundle 並實機檢查畫面"
     },
     {
