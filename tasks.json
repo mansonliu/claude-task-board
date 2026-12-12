@@ -453,13 +453,13 @@
     },
     {
       "id": "cura-zhtw-i18n",
-      "title": "Cura 繁中語系檔補完（816 條未翻譯）",
+      "title": "Cura 繁中語系檔補完（5.14.1 重建）",
       "status": "in_progress",
       "machine": "Mac",
       "category": "環境工具",
       "created": "2026-08-01",
       "updated": "2026-12-12",
-      "note": "Cura 升 5.14.1 後重建：沿用 798＋新翻 115 條，改用 rebuild.py（msgid 比對＋原廠快照）；待使用者 sudo 安裝與實機確認"
+      "note": "5.14.1 重建完成並安裝、實機確認正常；升級流程改 rebuild.py，見 HANDOFF"
     },
     {
       "id": "cmux-cross-model-handoff",
