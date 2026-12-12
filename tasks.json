@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -740,6 +740,16 @@
       "created": "2026-12-09",
       "updated": "2026-12-09",
       "note": "https://hanwenliu.blogspot.com/2020/05/GLP-1RA-SGLT-2i-regulation.html ｜2026-12-09 已上線並驗證，Codex 兩輪複審通過"
+    },
+    {
+      "id": "home-care-cgm-slides",
+      "title": "居家護理師 CGM 介紹投影片（45 分鐘）",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "演講教學",
+      "created": "2026-12-12",
+      "updated": "2026-12-12",
+      "note": "https://claude.ai/artifact/FvE9prKWfWN7HipDVqzZg9 ｜初稿 35 張完成，待校稿；Libre 2 藍牙更新細節與各廠牌干擾物質待講者核對"
     }
   ]
 }
