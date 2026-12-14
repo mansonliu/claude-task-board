@@ -764,7 +764,7 @@
     {
       "id": "iphone-garmin-scriptable-widget",
       "title": "iPhone 主畫面 Garmin 小工具（Scriptable）",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac mini",
       "category": "自動化",
       "created": "2026-12-14",
