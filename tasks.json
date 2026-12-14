@@ -760,6 +760,16 @@
       "created": "2026-12-12",
       "updated": "2026-12-12",
       "note": "https://harco-hyrox-prep.pages.dev/ ｜每天 09:30 launchd（com.mansonliu.harco-daily-update）：git pull → 抓 Garmin 活動與 HRV／安靜心率／睡眠 → 有新資料才用 claude -p 判斷備賽頁、跑步頁要不要改 → 有改就 build、commit、push（會自動改網頁；配速處方與課表骨架不自動改）。失敗跳 macOS 通知並寄信。log 在 ~/Library/Logs/harco-daily-update/history.log，管理指令在 repo 的 HANDOFF.md。2027-03-13 賽後檢討要不要收掉"
+    },
+    {
+      "id": "iphone-garmin-scriptable-widget",
+      "title": "iPhone 主畫面 Garmin 小工具（Scriptable）",
+      "status": "in_progress",
+      "machine": "Mac mini",
+      "category": "自動化",
+      "created": "2026-12-14",
+      "updated": "2026-12-14",
+      "note": "Mac 端 fetch.py 另存資料到 iCloud、Scriptable 程式已就位；等手機上加小工具確認畫面"
     }
   ]
 }
