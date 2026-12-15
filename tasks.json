@@ -634,12 +634,12 @@
     {
       "id": "web-portal",
       "title": "網頁入口：非 GitHub 的任務網頁依分類整理（Cloudflare Pages）",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac",
       "category": "環境工具",
       "created": "2026-10-25",
-      "updated": "2026-12-06",
-      "note": "https://task-portal-adz.pages.dev/ ｜只列另外做成網頁、不在 GitHub 上的東西（目前 HYROX 讀本、跑步訓練、大阪島、神隱少女解析、哥吉拉 -0.0 圖解、AMOC 科普），不放醫學、不轉貼任務看板；2026-12-05 版面改成上方一張長條配圖；清單在私人 repo web-portal 的 site/links.json，改完要 wrangler pages deploy（目前只有 Mini 登入）；交班單 web-portal/HANDOFF.md"
+      "updated": "2026-12-15",
+      "note": "https://task-portal-adz.pages.dev/ ｜已上線，12/13 起收七項（HYROX 讀本、跑步訓練、大阪島、神隱少女解析、哥吉拉 -0.0 圖解、AMOC 科普、魔術方塊圖解）；之後有新的非醫學網頁就加連結，不另開卡；清單在私人 repo web-portal 的 site/links.json，改完要部署，步驟見該 repo README.md 與 HANDOFF.md"
     },
     {
       "id": "blog-lipid-1151201",
