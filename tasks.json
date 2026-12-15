@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -744,12 +744,12 @@
     {
       "id": "home-care-cgm-slides",
       "title": "居家護理師 CGM 介紹投影片（45 分鐘）",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac",
       "category": "演講教學",
       "created": "2026-12-12",
-      "updated": "2026-12-14",
-      "note": "35 張已全部上線（Codex 第四輪必改已處理），等 12/15 演講。https://claude.ai/artifact/FvE9prKWfWN7HipDVqzZg9"
+      "updated": "2026-12-15",
+      "note": "12/15 演講已結束；投影片 35 張。https://claude.ai/artifact/FvE9prKWfWN7HipDVqzZg9"
     },
     {
       "id": "recurring-harco-daily-update",
