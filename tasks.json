@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -770,6 +770,16 @@
       "created": "2026-12-14",
       "updated": "2026-12-14",
       "note": "Mac 端 fetch.py 另存資料到 iCloud、Scriptable 程式已就位；等手機上加小工具確認畫面"
+    },
+    {
+      "id": "marvel-doomsday-guide",
+      "title": "漫威電影入門圖解網頁",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "生活",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "note": "製作中：角色能力、劇情整理、配圖，之後放 Cloudflare"
     }
   ]
 }
