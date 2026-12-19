@@ -780,6 +780,16 @@
       "created": "2026-12-16",
       "updated": "2026-12-16",
       "note": "https://marvel-doomsday-guide.pages.dev/ ｜角色能力卡片、六步劇情、小測驗"
+    },
+    {
+      "id": "zoom-live-notes",
+      "title": "線上會議即時轉錄與重點整理流程",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "環境工具",
+      "created": "2026-12-19",
+      "updated": "2026-12-19",
+      "note": "首次實作可用，流程待調整（一行指令啟動停止、會後一次定稿、轉寫提示詞）｜交班單在 Mini 的 ~/zoom-transcribe/HANDOFF.md"
     }
   ]
 }
