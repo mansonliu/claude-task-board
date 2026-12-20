@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -598,8 +598,8 @@
       "machine": "Mac mini",
       "category": "排程",
       "created": "2026-10-22",
-      "updated": "2026-10-25",
-      "note": "每月月初在 Mini 跑 ~/git/harco-hyrox-prep/scripts/garmin_pull.py（Garmin Personal API），把五個指標（同心率配速、Z1–2 比例、HRV 週均、睡眠、週跑量／最長跑）與手錶 VO2max 填進 running/_notes/06-monthly.html 紀錄表一列，再 ./build.sh 與 push。手動觸發，不是 launchd。https://harco-hyrox-prep.pages.dev/running/"
+      "updated": "2026-12-20",
+      "note": "https://harco-hyrox-prep.pages.dev/running/ ｜2026-12-12 起月檢已併入每日排程（recurring-harco-daily-update）：每月第一次執行時，自動在 running/_notes/06-monthly.html 月檢表加當月一列（同心率配速、140 以下比例、HRV 週均、睡眠、週跑量／最長跑），VO2max 寫「待補」，並 build、push。2027-01 是第一次自動加列（12 月那列是 12/2 手動加的）。這張卡只剩提醒：月初從手錶抄 VO2max（跑步、騎乘）告訴 Claude 補進那一列。要手動重跑：~/garmin-env/bin/python scripts/garmin_pull.py"
     },
     {
       "id": "blog-t1dm-sglt2i-followup-2026-10",
