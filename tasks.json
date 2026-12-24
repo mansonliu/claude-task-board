@@ -800,6 +800,16 @@
       "created": "2026-12-24",
       "updated": "2026-12-24",
       "note": "登入時自動啟動、當掉自動重啟（工作排程器）｜不會自動改任何檔案｜不需要遠端連這台時移除"
+    },
+    {
+      "id": "drip-coffee-holder",
+      "title": "3D 列印：濾掛咖啡架設計",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "硬體",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "note": "OpenSCAD 建模，與 Codex 協作"
     }
   ]
 }
