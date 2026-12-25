@@ -810,6 +810,16 @@
       "created": "2026-12-24",
       "updated": "2026-12-25",
       "note": "圓柱版＋底部整圈凹槽定案，已印出，使用者確認沒問題"
+    },
+    {
+      "id": "phone-battle-visual-2026-12",
+      "title": "手機對戰遊戲畫面大改版（與 Codex 協作）",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "生活",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "note": "https://mansonliu.github.io/phone-battle/｜改版中，線上仍是舊版"
     }
   ]
 }
