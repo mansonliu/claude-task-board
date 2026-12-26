@@ -638,8 +638,8 @@
       "machine": "Mac",
       "category": "環境工具",
       "created": "2026-10-25",
-      "updated": "2026-12-25",
-      "note": "https://task-portal-adz.pages.dev/ ｜已上線，12/25 起收九項（加入手機旗艦對戰）；之後有新的非醫學網頁就加連結，不另開卡；清單在私人 repo web-portal 的 site/links.json，改完要部署，步驟見該 repo README.md 與 HANDOFF.md"
+      "updated": "2026-12-26",
+      "note": "https://task-portal-adz.pages.dev/ ｜已上線，12/26 起收十項（加入台鐵知識大挑戰）；之後有新的非醫學網頁就加連結，不另開卡；清單在私人 repo web-portal 的 site/links.json，改完要部署，步驟見該 repo README.md 與 HANDOFF.md"
     },
     {
       "id": "blog-lipid-1151201",
