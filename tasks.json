@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -820,6 +820,16 @@
       "created": "2026-12-25",
       "updated": "2026-12-25",
       "note": "https://phone-battle.pages.dev/｜全螢幕擂台改版完成並搬到 Cloudflare，repo 已改私人、舊網址不留；使用者已試玩確認"
+    },
+    {
+      "id": "tra-quiz",
+      "title": "台鐵知識小測驗網頁",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "生活",
+      "created": "2026-12-26",
+      "updated": "2026-12-26",
+      "note": "https://tra-quiz.pages.dev/ ｜已上線，網頁入口已收；等使用者看過；交班單在 OneDrive 雜物/tra-quiz"
     }
   ]
 }
