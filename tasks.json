@@ -824,12 +824,12 @@
     {
       "id": "tra-quiz",
       "title": "台鐵知識小測驗網頁",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac",
       "category": "生活",
       "created": "2026-12-26",
-      "updated": "2026-12-26",
-      "note": "https://tra-quiz.pages.dev/ ｜已上線，網頁入口已收；等使用者看過；交班單在 OneDrive 雜物/tra-quiz"
+      "updated": "2026-12-28",
+      "note": "https://tra-quiz.pages.dev/ ｜已上線，網頁入口已收；交班單在 OneDrive 雜物/tra-quiz"
     }
   ]
 }
