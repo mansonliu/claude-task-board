@@ -483,13 +483,13 @@
     },
     {
       "id": "混合體能賽事備賽讀本-技術分析-八週計畫",
-      "title": "混合體能賽事備賽讀本（HARCO 完賽 → 2/13 HARCO 複測 → HYROX 2027）",
+      "title": "混合體能賽事備賽與跑步訓練（HARCO 完賽 → 2/13 HARCO 複測 → HYROX 2027）",
       "status": "in_progress",
       "machine": "Mac mini",
       "category": "生活",
       "created": "2026-08-20",
-      "updated": "2026-12-22",
-      "note": "12/22：第一次閾值跑 3 × 6 分完成，配速與課表不改，起跑規則改成每組從 5:30 起。下一步：12/29 3 × 8 分後再看配速；1/14 自測後一起調 Wall Ball 標準。網址 https://harco-hyrox-prep.pages.dev/ （跑步頁 /running/）"
+      "updated": "2026-12-28",
+      "note": "https://harco-hyrox-prep.pages.dev/ ｜跑步頁 https://harco-hyrox-prep.pages.dev/running/ ｜【進度】12/22：第一次閾值跑 3 × 6 分完成，配速與課表不改，起跑規則改成每組從 5:30 起。下一步：12/29 3 × 8 分後再看配速；1/14 自測後一起調 Wall Ball 標準。｜【每月月初要做】從手錶抄 VO2max（跑步、騎乘）告訴 Claude 補進月檢表；其餘欄位由每日排程在當月第一次執行時自動加列，2027-01 是第一次。｜【背景排程】每天 09:30 launchd（com.mansonliu.harco-daily-update）抓 Garmin，有新資料才判斷要不要改網頁，有改就自動 push（配速處方與課表骨架不自動改）；失敗跳 macOS 通知並寄信；log 在 ~/Library/Logs/harco-daily-update/history.log，管理指令與手動重跑見 repo 的 HANDOFF.md。2027-03-13 賽後檢討排程要不要收掉"
     },
     {
       "id": "obesity-guideline-proofread",
