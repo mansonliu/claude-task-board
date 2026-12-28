@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -804,12 +804,12 @@
     {
       "id": "drip-coffee-holder",
       "title": "3D 列印：濾掛咖啡架設計",
-      "status": "in_progress",
+      "status": "done",
       "machine": "Mac",
       "category": "硬體",
       "created": "2026-12-24",
-      "updated": "2026-12-27",
-      "note": "圓柱版實用後內圈會沾到咖啡，改做樹形雙側架版（四件卡扣組合）；STL 已出，等試印"
+      "updated": "2026-12-28",
+      "note": "樹形雙側架版（四件卡扣組合）已列印完成，組裝沒問題"
     },
     {
       "id": "phone-battle-visual-2026-12",
