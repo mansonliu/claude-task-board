@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "tasks": [
     {
       "id": "recurring-amedeo",
@@ -810,6 +810,16 @@
       "created": "2026-12-26",
       "updated": "2026-12-28",
       "note": "https://tra-quiz.pages.dev/ ｜已上線，網頁入口已收；交班單在 OneDrive 雜物/tra-quiz"
+    },
+    {
+      "id": "whale-bookmark",
+      "title": "鯨魚書籤（3D 列印）",
+      "status": "in_progress",
+      "machine": "Mac",
+      "category": "硬體",
+      "created": "2027-01-01",
+      "updated": "2027-01-01",
+      "note": "STL 已出，等試印"
     }
   ]
 }
